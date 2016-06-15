@@ -1,0 +1,61 @@
+# Armory
+All great adventure mods and games have a surplus of weaponry to choose from. So, Lost Eclipse is taking that idea even further by introducing new leveling features and abilities.
+
+Weapons and armor will essentially be able to “level up” by gaining experience. As your weapon levels up, you in turn will be able to better use that weapon. Your weapons will be able to gain bonuses, such as strengthening existing abilities, increasing damage, increasing durability (even up to being indestructible), or having opportunities to instantly kill enemies.
+
+-----
+
+### Melee Weapons
+Melee weapons come in three forms: daggers, swords, and maces. On top of that, they can also be made from several different materials on top of vanilla materials: steel, malachite, vexal, and astrill. Of course, an Astrill mace will obviously be more powerful than a steel dagger, but it’s up to you to choose your own combination.
+
+Daggers, swords, and maces all have different perks, or well, differences too. For example, daggers might not do as much damage as maces, but maces are extremely fragile, and need replacing frequently. You’ll have to find the right mix between material and type of weapon for yourself.
+
+### Ranged Weapons
+Ranged weapons will also be largely focused on in Lost Eclipse, primarily in the form of staffs. Staff’s are fairly powerful, though can be expensive to craft and hard to obtain. Staff’s also come in a variety of forms, but are more limited than melee weapons. Regardless, they’ll come in the following forms: iron, malachite, and astrill.
+
+### Armor Sets
+Armor sets will come in pretty much the same materials as the weapons: steel, malachite, vexal, and astrill. Obviously, those are ordered in how rare/powerful they are.
+
+There are more than just armor sets too, though, refer to the Special Armor section instead.
+
+-----
+
+### Weapon List
+
+(_italicized_ weapons are uncraftable)
+
+### Generic Melee
+* Iron Dagger
+* Iron Mace
+* Malachite Dagger
+* Malachite Sword
+* Malachite Mace
+* Vexal Dagger
+* Vexal Sword
+* Vexal Mace
+* Astrill Dagger
+* Astrill Sword
+* Astrill Mace
+
+### Special Melee
+* Crystallized Sword
+* Gyro Mace
+* _Shadow Blade_
+* _Malice Blade_
+* _Dark Malice Blade_
+* _Divine Rapier_
+* _Void Hammer_
+* _Excalibur Rapier_
+
+### Generic Ranged
+* Iron Staff
+* Malachite Staff
+* Astrill Staff
+* Vexal Bow
+
+### Special Ranged
+* _Inferno Staff_
+* _Blizzard Staff_
+* _Lightning Staff_
+* _Elemental Staff_
+* _Oblivion Staff_
