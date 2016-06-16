@@ -6,7 +6,7 @@ Weapons and armor will essentially be able to “level up” by gaining experien
 -----
 
 ### Melee Weapons
-Melee weapons come in three forms: daggers, swords, and maces. On top of that, they can also be made from several different materials on top of vanilla materials: steel, malachite, vexal, and astrill. Of course, an Astrill mace will obviously be more powerful than a steel dagger, but it’s up to you to choose your own combination.
+Melee weapons come in three forms: daggers, swords, and maces. On top of that, they can also be made from several different materials on top of vanilla materials: malachite, vexal, and astrill. Of course, an Astrill mace will obviously be more powerful than a malachite dagger, but it’s up to you to choose your own combination.
 
 Daggers, swords, and maces all have different perks, or well, differences too. For example, daggers might not do as much damage as maces, but maces are extremely fragile, and need replacing frequently. You’ll have to find the right mix between material and type of weapon for yourself.
 
