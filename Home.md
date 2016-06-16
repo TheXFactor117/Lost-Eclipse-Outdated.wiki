@@ -16,6 +16,6 @@ TheXFactor117 - Creator & Lead-Developer
 ### Progress
 Overall Completion - 35%
 
-Planning Completion - 75%
-Code Completion - 10%
-Artwork Completion - 20%
+* Planning Completion - 75%
+* Code Completion - 10%
+* Artwork Completion - 20%
