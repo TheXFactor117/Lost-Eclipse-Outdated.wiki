@@ -59,3 +59,16 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 * _Lightning Staff_
 * _Elemental Staff_
 * _Oblivion Staff_
+
+-----
+
+### Armor List
+
+(_italicized_ armors are uncraftable) 
+
+### Generic Armor Sets
+* Malachite Armor
+* Astrill Armor
+
+### Special Armor
+* Gyro Chestplate
