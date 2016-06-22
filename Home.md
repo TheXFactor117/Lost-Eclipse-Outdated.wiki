@@ -8,7 +8,7 @@ Lost Eclipse (LE) is simply the pinnacle of all adventure mods. Built from the f
 
 For more specific information about the mod, visit these pages:
 
-Story - Features - Monsters - Armory - Items & Blocks
+Story - [Features](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Features) - [Monsters](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Monsters) - [Armory](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Armory) - [Items & Blocks](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Items-&-Blocks)
 
 ### The Team
 TheXFactor117 - Creator & Lead-Developer
