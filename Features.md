@@ -21,3 +21,11 @@ The monsters you fight will now come in a variety of levels, each one being prog
 * _Legendary_ - a monster with a powerful special ability, as well as largely increased stats.
 
 So, next time you see a _legendary_ monster, you might just want to turn around. Or, pursue it for its boss-like loot. In some cases, _legendary_ monsters can drop better loot than some bosses, so we didn’t just incorporate this to make your life even harder.
+
+### Dungeons
+Lost Eclipse puts a lot of emphasis on dungeons, which is why they are a big part of the mod. Dungeons will spawn throughout the world, underground and above ground, and will range in a variety of difficulties. All dungeons will include some sort of mini-boss, though others could possibly include important bosses that go along with the story line.
+
+Dungeons are randomly generated based on a certain set of rooms. Some rooms could be simply to take up space, others could be "loot rooms", while others could be traps or puzzles. One thing we strive to create is a unique dungeon, compromised of a variety of rooms. As you get to the end of the dungeon, you'll end up in the boss room, which will host the boss for that dungeon along with a variety of quality loot.
+
+### Soul Gems
+You might come across what's known as a Soul Gem. These gems are unique because they have the ability to absorb enemy souls, which you can then use for a variety of purposes, such as using powerful magical weapons, or even absorbing a bit of health for your own benefit.
