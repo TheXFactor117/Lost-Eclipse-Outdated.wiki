@@ -55,9 +55,9 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 ### Special Ranged
 * _Inferno Staff_ - shoots fireballs
 * _Blizzard Staff_ - shoots frostbites
-* _Lightning Staff_ shoots lightning bolts
+* _Lightning Staff_ - shoots lightning bolts
 * _Elemental Staff_ - shoots either fireballs, frostbites, or magic.
-* _Oblivion Staff_ shoots dark magic
+* _Oblivion Staff_ - shoots dark magic
 
 -----
 
