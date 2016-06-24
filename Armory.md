@@ -38,27 +38,26 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 * Astrill Mace
 
 ### Special Melee
-* Crystallized Sword
+* _Crystallized Sword_
 * Gyro Mace
-* _Shadow Blade_
+* _Shadow Blade_ - inflicts weakness
 * _Malice Blade_
-* _Dark Malice Blade_
+* _Dark Malice Blade_ - inflicts the wither effect
 * _Divine Rapier_
-* _Void Hammer_
-* _Excalibur Rapier_
+* _Void Hammer_ - increased knockback
+* _Excalibur Rapier_ - inflicts fire
 
 ### Generic Ranged
-* Iron Staff
-* Malachite Staff
-* Astrill Staff
-* Vexal Bow
+* Iron Staff - shoots magic
+* Malachite Staff - shoots magic
+* Astrill Staff - shoots magic
 
 ### Special Ranged
-* _Inferno Staff_
-* _Blizzard Staff_
-* _Lightning Staff_
-* _Elemental Staff_
-* _Oblivion Staff_
+* _Inferno Staff_ - shoots fireballs
+* _Blizzard Staff_ - shoots frostbites
+* _Lightning Staff_ shoots lightning bolts
+* _Elemental Staff_ - shoots either fireballs, frostbites, or magic.
+* _Oblivion Staff_ shoots dark magic
 
 -----
 
