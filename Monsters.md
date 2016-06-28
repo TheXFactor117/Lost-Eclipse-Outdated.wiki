@@ -3,32 +3,34 @@ Lost Eclipse puts a lot of emphasis on the monsters and bosses throughout the mo
 
 Also, Lost Eclipse doesn’t just add monsters. It adds an entire new system based around the idea that monsters have different levels. For example, a monster has a chance of being spawned in as a “legendary” monster, which means that the specific monster will have unique increases to its stats, and perhaps even new abilities as well.
 
+_Italicized_ monsters have the highest priority.
+
 ### Bosses
 * King Rahman
-* Kouyate
+* _Kouyate_
 
 ### Semi-Bosses
 * Pharoahs
-* Mini-Golems
+* _Mini-Golems_
 * Wraith Deathlords
 
 ### Rare Monsters
-* Golems
-* Trolls
+* _Golems_
+* _Trolls_
 * Wraiths
 
 ### Semi-Rare Monsters
-* Bandits
-* Banshees
+* _Bandits_
+* _Banshees_
 * Frozen Wights
 * Orcs
-* Pirates
+* _Pirates_
 
 ### Common Monsters
-* Barbarians
+* _Barbarians_
 * Bears
-* Ghosts
+* _Ghosts_
 * Goblins
-* Mummies
+* _Mummies_
 * Snow Blazes
-* Valkyries
+* _Valkyries_
