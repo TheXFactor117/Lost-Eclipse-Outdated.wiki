@@ -10,10 +10,3 @@ For more specific information about the mod, visit the pages on the side.
 
 ### The Team
 TheXFactor117 - Creator & Lead-Developer
-
-### Progress
-Overall Completion - 35%
-
-* Planning Completion - 75%
-* Code Completion - 10%
-* Artwork Completion - 20%
