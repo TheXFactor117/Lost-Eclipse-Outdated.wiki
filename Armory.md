@@ -43,6 +43,7 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 * _Shadow Blade_ - inflicts weakness
 * _Malice Blade_
 * _Dark Malice Blade_ - inflicts the wither effect
+* Soul Infused Sword - increases amount of souls captured
 * _Divine Rapier_
 * _Void Hammer_ - increased knockback
 * _Excalibur Rapier_ - inflicts fire
@@ -69,5 +70,8 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 * Malachite Armor
 * Astrill Armor
 
-### Special Armor
+### Special Armor Sets
+* Soul Infused Armor - adds a percentage chance to not consume souls when wielding magic.
+
+### Special Armor Pieces
 * Gyro Chestplate
