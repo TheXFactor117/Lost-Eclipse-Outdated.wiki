@@ -12,12 +12,38 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 
 ### Ingots & Gems
 * Malachite Ingot (Uncommon)
-* Vexal Gem (Rare)
-* Astrill Gem (Legendary)
-* Astrill Gem Fragment (Rare)
-* Soul Gem (Rare)
+* **Garnet** (Uncommon)
 * Soul Gem Fragment (Uncommon)
+* Soul Gem (Rare)
+* **Flawless Garnet** (Rare)
+* **Onyx Gem** (Rare)
+* **Amethyst** (Rare)
+* Vexal Gem (Rare)
 * Ethereal Gem (Rare)
+* Astrill Gem Fragment (Rare)
+* Astrill Gem (Legendary)
+* **Flawless Amethyst** (Legendary)
+* Chysolite Gem (Legendary)
+
+### **Glyphs** - Glyphs are common throughout the mod, and can be used to create scrolls and jewelry and even modify weaponry.
+* Fire Glyph (Basic)
+* Frost Glyph (Basic)
+* Poison Glyph (Basic)
+* Strength Glyph (Uncommon)
+* Glyph of Minor Damage (Uncommon)
+* Minor Ethereal Glyph (Uncommon)
+* Hardened Glyph (Uncommon)
+* Elemental Glyph (Rare)
+* Darkened Glyph (Rare)
+* Brightened Glyph (Rare)
+* Blood Glyph (Rare)
+* Absorption Glyph (Rare)
+* Minor Conjuration Glyph (Rare)
+* Major Ethereal Glyph (Legendary)
+* Chained Glyph (Legendary)
+* Invisibile Glyph (Legendary)
+* Major Conjuration Glyph (Legendary)
+* Void Glyph (Ancient)
 
 ### Scrolls
 * Fireball Scroll (Uncommon) - shoots a fireball
@@ -33,7 +59,7 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 * Void Scroll (Legendary) - enemies within a 10 block radius are instantly killed
 * **Scroll of Remy** (Ancient) - summons a ghost of Remy
 
-### **Baubles**
+### **Jewelry**
 * Golden Ring of Minor Health (Uncommon) - increases the players max health by 2 points.
 * Golden Ring of Minor Damage (Uncommon) - increases the players max damage by 5%.
 * Belt of Fire Resistance (Uncommon) - player becomes resistant to fire.
@@ -52,6 +78,7 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 * Frost Rod (Basic)
 * Frost Dust (Basic)
 * **Golden Ring** (Basic)
+* **Glyph Pattern** (Basic-Legendary)
 * Golem Gyro (Uncommon)
 * **Diamond Ring** (Rare)
 * **Astrill** Ring (Legendary)
