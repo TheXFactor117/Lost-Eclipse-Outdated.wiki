@@ -23,6 +23,7 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 ### Weapon List
 
 (_italicized_ weapons are uncraftable)
+(**bolded** weapons are planned, not yet implemented)
 
 ### Generic Melee
 * Iron Dagger
@@ -43,7 +44,7 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 * _Shadow Blade_ - inflicts weakness
 * _Malice Blade_
 * _Dark Malice Blade_ - inflicts the wither effect
-* Soul Infused Sword - increases amount of souls captured
+* **Soul Infused Sword** - increases amount of souls captured
 * _Divine Rapier_
 * _Void Hammer_ - increased knockback
 * _Excalibur Rapier_ - inflicts fire
@@ -71,7 +72,7 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 * Astrill Armor
 
 ### Special Armor Sets
-* Soul Infused Armor - adds a percentage chance to not consume souls when wielding magic.
+* **Soul Infused Armor** - adds a percentage chance to not consume souls when wielding magic.
 
 ### Special Armor Pieces
 * Gyro Chestplate
