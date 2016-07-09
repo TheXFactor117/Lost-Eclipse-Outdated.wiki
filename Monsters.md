@@ -30,7 +30,7 @@ _Italicized_ monsters have the highest priority.
 * _Barbarians_
 * Bears
 * _Ghosts_
-* Goblins
-* _Mummies_
-* Snow Blazes
+* Goblins - drops staffs and staff bases more commonly
+* _Mummies_ - drops lapis, gold, diamonds, and emeralds more commonly
+* Snow Blazes - drops frost rods and frost dust more commonly
 * _Valkyries_
