@@ -5,7 +5,7 @@ Here, you'll be able to find the exact workings of our loot system, being able t
 
 -----
 
-### Entities
+## Entities
 Monster loot tables are split up into several categories. Monsters are assigned two values: a static rarity and a randomly assigned level. According to these two factors, a loot table is chosen for that monster. For instance, a semi-rare superior monster will be given loot according to the `semirare_superior` loot table.
 
 Here is the basic structure call for loot tables, using a common normal monster:
@@ -27,6 +27,7 @@ Essentially, once a monster dies, the `common_normal` table is called. This tabl
 
 > Note: the min/max roll numbers might be changed in the future. This is because if you somehow manage to pass the `semiboss_normal` table at 0.05% from `common_normal`, there is still a chance the roll number will be 0.
 
+## Percentages
 Here are the percentage chances for every loot table possible:
 
 **Common**
@@ -68,3 +69,39 @@ Hardened | 100% | 50% | 25% | 10%
 Superior | 100% | 65% | 40% | 20%
 Elite | 100% | 85% | 60% | 35%
 Legendary | 100% | 100% | 85% | 60%
+
+## Items
+Here you will be able to find every specific item added to each loot table. Sorted by rarity. Tables are split up into 3 categories, items (Lost Eclipse items), weapons (Lost Eclipse and Vanilla weapons), and vanilla (Vanilla Items).
+
+Key:
+* _item name: weight, min/max_
+
+### Common
+**Items**
+* Malachite Ingot: 3, 1
+* Soul Gem Fragment: 3, 1/2
+* Frost Rod: 5, 1
+* Frost Dust: 7, 1
+* Fireball Scroll: 1, 1
+* Frostbite Scroll: 1, 1
+
+**Weapons**
+* Iron Dagger: 5, 1
+* Iron Sword: 4, 1
+* Iron Mace: 3, 1
+* Malachite Dagger: 4, 1
+* Malachite Sword: 3, 1
+* Malachite Mace: 2, 1
+* Crystallized Sword: 2, 1
+* Iron Staff: 3, 1
+
+**Vanilla**
+* Apple: 8, 0/3
+* Wheat: 6, 0/3
+* Coal: 4, 1
+* Iron Ingot: 2, 1
+* Gold Ingot: 1, 1
+
+### Semi-Rare
+**Items**
+To be finished...
