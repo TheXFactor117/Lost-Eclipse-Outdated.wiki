@@ -25,7 +25,8 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 * **Flawless Amethyst** (Legendary)
 * Chysolite Gem (Legendary)
 
-### **Glyphs** - Glyphs are common throughout the mod, and can be used to create scrolls and jewelry and even modify weaponry.
+### Glyphs 
+**Glyphs** are common throughout the mod, and can be used to create scrolls and jewelry and even modify weaponry.
 * Fire Glyph (Basic)
 * Frost Glyph (Basic)
 * Poison Glyph (Basic)
