@@ -12,21 +12,21 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 
 ### Ingots & Gems
 * Malachite Ingot (Uncommon)
-* **Garnet** (Uncommon)
+* Garnet (Uncommon)
 * Soul Gem Fragment (Uncommon)
 * Soul Gem (Rare)
-* **Flawless Garnet** (Rare)
-* **Onyx Gem** (Rare)
-* **Amethyst** (Rare)
+* Flawless Garnet (Rare)
+* Onyx Gem (Rare)
+* Amethyst (Rare)
 * Vexal Gem (Rare)
 * Ethereal Gem (Rare)
 * Astrill Gem Fragment (Rare)
 * Astrill Gem (Legendary)
-* **Flawless Amethyst** (Legendary)
+* Flawless Amethyst (Legendary)
 * Chysolite Gem (Legendary)
 
 ### Glyphs 
-**Glyphs** are common throughout the mod, and can be used to create scrolls and jewelry and even modify weaponry.
+Glyphs are common throughout the mod, and can be used to create scrolls and jewelry and even modify weaponry.
 * Fire Glyph (Basic)
 * Frost Glyph (Basic)
 * Poison Glyph (Basic)
@@ -49,18 +49,18 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 ### Scrolls
 * Fireball Scroll (Uncommon) - shoots a fireball
 * Frostbite Scroll (Uncommon) - shoots a frostbite
-* **Hardened Scroll** (Uncommon) - increased resistance for 20 seconds
+* Hardened Scroll (Uncommon) - increased resistance for 20 seconds
 * Ethereal Scroll (Rare) - restores a bit of health back to player
 * Radiation Scroll (Rare) - enemies within a 10 block radius are set on fire
 * Elemental Scroll (Rare) - deals a random scroll effect (fireball, frostbite, or ethereal)
-* **Familiar Conjuration Scroll** (Rare) - summons a ghost to fight for you for 60 seconds
-* **Flame Cloak Scroll** (Rare) - gives a flame cloak to the user for 30 seconds. Enemies attacking you are set on fire
-* **Invisibility Scroll** (Legendary) - user becomes invisible for 20 seconds
-* **Infused Ethereal Scroll** (Legendary) - restores a chunk of health back to the player
+* Familiar Conjuration Scroll (Rare) - summons a ghost to fight for you for 60 seconds
+* Flame Cloak Scroll (Rare) - gives a flame cloak to the user for 30 seconds. Enemies attacking you are set on fire
+* Invisibility Scroll (Legendary) - user becomes invisible for 20 seconds
+* Infused Ethereal Scroll (Legendary) - restores a chunk of health back to the player
 * Void Scroll (Legendary) - enemies within a 10 block radius are instantly killed
-* **Scroll of Remy** (Ancient) - summons a ghost of Remy
+* Scroll of Remy (Ancient) - summons a ghost of Remy
 
-### **Jewelry**
+### Jewelry
 * Golden Ring of Minor Health (Uncommon) - increases the players max health by 2 points.
 * Golden Ring of Minor Damage (Uncommon) - increases the players max damage by 5%.
 * Belt of Fire Resistance (Uncommon) - player becomes resistant to fire.
@@ -78,11 +78,11 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 * Staff Base (Basic)
 * Frost Rod (Basic)
 * Frost Dust (Basic)
-* **Golden Ring** (Basic)
-* **Glyph Pattern** (Basic-Legendary)
+* Golden Ring (Basic)
+* Glyph Pattern** (Basic-Legendary)
 * Golem Gyro (Uncommon)
-* **Diamond Ring** (Rare)
-* **Astrill** Ring (Legendary)
+* Diamond Ring (Rare)
+* Astrill Ring (Legendary)
 
 -----
 
