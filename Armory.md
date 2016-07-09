@@ -65,7 +65,8 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 
 ### Armor List
 
-(_italicized_ armors are uncraftable) 
+(_italicized_ armors are uncraftable)  
+(**bolded** armors are planned, not yet implemented) 
 
 ### Generic Armor Sets
 * Malachite Armor
