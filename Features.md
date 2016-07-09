@@ -1,4 +1,17 @@
 # Features
+Lost Eclipse incorporates many new features and concepts, creating a much more immersive and diverse experience. Here we have detailed many of the major features within Lost Eclipse, some even having their own dedicated pages.
+
+Contents:
+* Rarities
+* Enemy Leveling
+* Dungeons
+* Loot Tables
+* Advanced Melee
+* Staffs and Scrolls
+* Souls
+
+-----
+
 ### Rarities
 Throughout the mod, you’ll notice that every item comes with a rarity (within Lost Eclipse). These rarities essentially just tell how easy, or hard, it is to acquire the specific item. For example, each item will have one of the following rarities:
 
@@ -29,6 +42,12 @@ Dungeons are randomly generated based on a certain set of rooms. Some rooms coul
 
 ### Loot Tables
 Lost Eclipse takes advantage of the new Loot Table feature extensively, becoming one of the main focal points of the mod, and one of the main ways many uncraftable items are obtained. This system is extensively detailed out [here](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Loot).
+
+### Advanced Melee
+Weapons added in by Lost Eclipse make use of the new attack speed feature. Since melee weapons are split up into different categories, daggers and rapiers swing faster than their counterparts, but also deal less damage at the same time. On the other hand, you can opt for the slow swinging, massive damage dealing maces instead.
+
+### Staffs and Scrolls
+Two components of the combat system within Lost Eclipse revolve around Staffs and Scrolls. Both of these types of weaponry offer a much more diverse way to handle combat, giving you the power to fire magic at enemies or even give yourself some health. Higher rarity scrolls and staffs often signal much more powerful abilities, such as instantly killing enemies around you or even dealing massive amounts of damage.
 
 ### Souls
 You might come across what's known as a Soul Gem. These gems are unique because they have the ability to absorb enemy souls, which you can then use for a variety of purposes, such as using powerful magical weapons, or even absorbing a bit of health for your own benefit. In order to absorb souls, you must have a Soul Gem in your inventory. As you kill enemies, you might be awarded souls for killing it. By default, there is a 33% chance you will obtain an enemies soul, though they are a multitude of items which you can use to increase this chance.
