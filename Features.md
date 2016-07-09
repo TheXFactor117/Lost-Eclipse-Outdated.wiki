@@ -6,6 +6,7 @@ Contents:
 * Enemy Leveling
 * Dungeons
 * Loot Tables
+* Baubles
 * Advanced Melee
 * Staffs and Scrolls
 * Souls
@@ -42,6 +43,9 @@ Dungeons are randomly generated based on a certain set of rooms. Some rooms coul
 
 ### Loot Tables
 Lost Eclipse takes advantage of the new Loot Table feature extensively, becoming one of the main focal points of the mod, and one of the main ways many uncraftable items are obtained. This system is extensively detailed out [here](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Loot).
+
+### Baubles
+Lost Eclipse makes very good use of the Baubles API, implementing several rings, amulets, and belts all with unique and powerful abilities attached to them. You can read up more on the specifics in the [Items & Blocks](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Items-&-Blocks) section.
 
 ### Advanced Melee
 Weapons added in by Lost Eclipse make use of the new attack speed feature. Since melee weapons are split up into different categories, daggers and rapiers swing faster than their counterparts, but also deal less damage at the same time. On the other hand, you can opt for the slow swinging, massive damage dealing maces instead.
