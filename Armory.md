@@ -43,23 +43,31 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 * Gyro Mace
 * _Shadow Blade_ - inflicts weakness
 * _Malice Blade_
+* **_Blade of Woe_** (Rare) - restores a bit of health back per hit (percentage chance)
 * _Dark Malice Blade_ - inflicts the wither effect
 * **Soul Infused Sword** - increases amount of souls captured
 * _Divine Rapier_
 * _Void Hammer_ - increased knockback
 * _Excalibur Rapier_ - inflicts fire
+* _**Ardon's Dagger**_ (Ancient)
+* _**Blade of the Founders**_ (Ancient)
 
 ### Generic Ranged
-* Iron Staff - shoots magic
-* Malachite Staff - shoots magic
-* Astrill Staff - shoots magic
+* Iron Staff (Uncommon) - shoots magic
+* Malachite Staff (Rare) - shoots magic
+* Astrill Staff (Legendary) - shoots magic
 
 ### Special Ranged
-* _Inferno Staff_ - shoots fireballs
-* _Blizzard Staff_ - shoots frostbites
-* _Lightning Staff_ - shoots lightning bolts
-* _Elemental Staff_ - shoots either fireballs, frostbites, or magic.
-* _Oblivion Staff_ - shoots dark magic
+* _Inferno Staff_ (Uncommon) - shoots fireballs
+* _Blizzard Staff_ (Uncommon) - shoots frostbites
+* _**Staff of Minor Healing**_ (Uncommon) - restores a bit of health to the user
+* _Lightning Staff_ (Rare) - shoots lightning bolts
+* _Elemental Staff_ (Rare) - shoots either fireballs, frostbites, or magic
+* _**Conjuration Staff**_ (Rare) - summons a ghost to fight for you for 20 seconds
+* _**Radiation Staff**_ (Rare) - enemies within a 10 block radius catch fire
+* _Oblivion Staff_ (Legendary) - shoots dark magic
+* _**Staff of Major Healing**_ (Legendary) - restores a chunk of health to the user
+* _**Staff of Authority**_ (Ancient) - completely restores the users health while dealing 20 points of damage in a 10 block radius
 
 -----
 
