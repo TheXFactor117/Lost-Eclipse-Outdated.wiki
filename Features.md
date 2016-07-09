@@ -23,9 +23,14 @@ The monsters you fight will now come in a variety of levels, each one being prog
 So, next time you see a _legendary_ monster, you might just want to turn around. Or, pursue it for its boss-like loot. In some cases, _legendary_ monsters can drop better loot than some bosses, so we didn’t just incorporate this to make your life even harder.
 
 ### Dungeons
-Lost Eclipse puts a lot of emphasis on dungeons, which is why they are a big part of the mod. Dungeons will spawn throughout the world, underground and above ground, and will range in a variety of difficulties. All dungeons will include some sort of mini-boss, though others could possibly include important bosses that go along with the story line.
+Lost Eclipse puts a lot of emphasis on [dungeons](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Dungeons), which is why they are a big part of the mod. Dungeons will spawn throughout the world, underground and above ground, and will range in a variety of difficulties. All dungeons will include some sort of mini-boss, though others could possibly include important bosses that go along with the story line.
 
 Dungeons are randomly generated based on a certain set of rooms. Some rooms could be simply to take up space, others could be "loot rooms", while others could be traps or puzzles. One thing we strive to create is a unique dungeon, compromised of a variety of rooms. As you get to the end of the dungeon, you'll end up in the boss room, which will host the boss for that dungeon along with a variety of quality loot.
 
-### Soul Gems
-You might come across what's known as a Soul Gem. These gems are unique because they have the ability to absorb enemy souls, which you can then use for a variety of purposes, such as using powerful magical weapons, or even absorbing a bit of health for your own benefit.
+### Loot Tables
+Lost Eclipse takes advantage of the new Loot Table feature extensively, becoming one of the main focal points of the mod, and one of the main ways many uncraftable items are obtained. This system is extensively detailed out [here](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Loot).
+
+### Souls
+You might come across what's known as a Soul Gem. These gems are unique because they have the ability to absorb enemy souls, which you can then use for a variety of purposes, such as using powerful magical weapons, or even absorbing a bit of health for your own benefit. In order to absorb souls, you must have a Soul Gem in your inventory. As you kill enemies, you might be awarded souls for killing it. By default, there is a 33% chance you will obtain an enemies soul, though they are a multitude of items which you can use to increase this chance.
+
+Many items also use souls as "ammunition". For instance, in order to use a Staff, you are going to need to consume souls. Higher ranking staffs will also likely require more souls than lower ones. There are also items which you can use to lower the amount of souls certain Staffs consume.
