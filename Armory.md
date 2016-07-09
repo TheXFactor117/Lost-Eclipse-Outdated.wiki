@@ -22,7 +22,7 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 
 ### Weapon List
 
-(_italicized_ weapons are uncraftable)
+(_italicized_ weapons are uncraftable)  
 (**bolded** weapons are planned, not yet implemented)
 
 ### Generic Melee
