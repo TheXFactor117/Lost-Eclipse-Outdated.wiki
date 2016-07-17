@@ -11,4 +11,7 @@ A summary of the major features added in by Lost Eclipse can be found [here](htt
 For more specific information about the mod, visit the pages on the side.
 
 ### The Team
-TheXFactor117 - Creator & Lead-Developer
+TheXFactor117 - Creator & Lead-Developer  
+Krill13 - Modeler  
+Amzahr - Texturer  
+towind - Lore Writer & Texturer
