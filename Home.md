@@ -8,4 +8,15 @@ Lost Eclipse (LE) is simply the pinnacle of all adventure mods. Built from the f
 
 A summary of the major features added in by Lost Eclipse can be found [here](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Features).
 
-For more specific information about the mod, visit the pages on the side.
+**Table of Contents**
+* Features
+  * [Armory](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Armory)
+  * [Items & Blocks](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Items-&-Blocks)
+  * [Loot](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Loot)
+  * World Generation
+    * [Structure Generation](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Structures)
+    * [Dungeons](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Dungeons)
+  * [Monsters](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Monsters)
+    * Bosses
+* [Story](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Story)
+  * Quests
