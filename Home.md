@@ -9,9 +9,3 @@ Lost Eclipse (LE) is simply the pinnacle of all adventure mods. Built from the f
 A summary of the major features added in by Lost Eclipse can be found [here](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Features).
 
 For more specific information about the mod, visit the pages on the side.
-
-### The Team
-TheXFactor117 - Creator & Lead-Developer  
-Krill13 - Modeler  
-Amzahr - Texturer  
-towind - Lore Writer & Texturer
