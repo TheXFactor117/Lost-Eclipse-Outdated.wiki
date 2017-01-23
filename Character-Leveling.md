@@ -1,0 +1,2 @@
+# Character Leveling
+When you first start playing the mod, your character will be able to level up by gaining experience through doing certain tasks. Every time you level up, your character will gain a skill point, in which you can invest into one of the four main trees: Warrior, Hunter, Mage, and Assassin.
