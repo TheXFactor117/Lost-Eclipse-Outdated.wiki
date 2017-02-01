@@ -11,16 +11,16 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 * Nova
 
 ### Ingots & Gems
+* Garnet (Common)
 * Verantium Ingot (Uncommon)
-* Garnet (Uncommon)
 * Flawless Garnet (Rare)
 * Onyx Gem (Rare)
 * Amethyst (Rare)
 * Vexal Gem (Rare)
-* Ethereal Gem (Rare)
-* Astrill Gem Fragment (Rare)
+* Ethereal Gem (Ultra Rare)
+* Flawless Amethyst (Ultra Rare)
+* Astrill Gem Fragment (Ultra Rare)
 * Astrill Gem (Legendary)
-* Flawless Amethyst (Legendary)
 * Chysolite Gem (Legendary)
 
 ### Glyphs 
@@ -35,8 +35,8 @@ Glyphs are common throughout the mod, and can be used to create scrolls and jewe
 * Radiation Scroll (Rare) - enemies within a 10 block radius are set on fire
 * Familiar Conjuration Scroll (Rare) - summons a ghost to fight for you for 60 seconds
 * Flame Cloak Scroll (Rare) - gives a flame cloak to the user for 30 seconds. Enemies attacking you are set on fire
-* Invisibility Scroll (Legendary) - user becomes invisible for 20 seconds
-* Infused Ethereal Scroll (Legendary) - restores a chunk of health back to the player
+* Invisibility Scroll (Ultra Rare) - user becomes invisible for 20 seconds
+* Infused Ethereal Scroll (Ultra Rare) - restores a chunk of health back to the player
 * Void Scroll (Legendary) - enemies within a 10 block radius are instantly killed
 * Scroll of Remy (Archaic) - summons a ghost of Remy
 
@@ -44,14 +44,14 @@ Glyphs are common throughout the mod, and can be used to create scrolls and jewe
 * Golden Ring of Minor Health (Uncommon) - increases the players max health by 5%.
 * Golden Ring of Minor Damage (Uncommon) - increases the players max damage by 5%.
 * Belt of Fire Resistance (Uncommon) - player becomes resistant to fire.
-* Soul Ring (Rare) - items using souls use one less soul than normal (can stack).
-* Soul Amulet (Rare) - items using souls use one less soul than normal (can stack).
+* Soul Ring (Rare) - items using mana use less mana than normal (can stack).
+* Soul Amulet (Rare) - items using mana use less mana than normal (can stack).
 * Golden Ring of Health (Rare) - increases the players max health by 10%.
 * Golden Ring of Damage (Rare) - increases melee damage by 10%.
 * Belt of Resistance (Rare) - increases damage resistance by 5%.
-* Infused Soul Ring (Legendary) - items using souls use 3 less souls than normal (can stack with armor).
-* Infused Soul Amulet (Legendary) - items using souls use 3 less souls than normal (can stack).
-* Soul Amulet of Valadur (Archaic) - items using souls no longer require souls.
+* Infused Soul Ring (Ultra Rare) - items using mana use less mana than normal (can stack).
+* Infused Soul Amulet (Ultra Rare) - items using mana use less mana than normal (can stack).
+* Soul Amulet of Valadur (Archaic) - items using mana no longer require mana.
 * Forerunner Belt (Archaic) - grants immunity to fire, frost, and poison.
 
 ### Miscellaneous Items
