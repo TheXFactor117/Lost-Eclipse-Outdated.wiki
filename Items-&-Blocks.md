@@ -55,11 +55,11 @@ Glyphs are common throughout the mod, and can be used to create scrolls and jewe
 * Forerunner Belt (Archaic) - grants immunity to fire, frost, and poison.
 
 ### Miscellaneous Items
-* Staff Base (Basic)
-* Frost Rod (Basic)
-* Frost Dust (Basic)
-* Golden Ring (Basic)
-* Glyph Pattern (Basic-Legendary)
+* Staff Base (Common)
+* Frost Rod (Common)
+* Frost Dust (Common)
+* Golden Ring (Common)
+* Glyph Pattern (Common-Legendary)
 * Golem Gyro (Uncommon)
 * Diamond Ring (Rare)
 * Astrill Ring (Legendary)
@@ -73,3 +73,6 @@ Glyphs are common throughout the mod, and can be used to create scrolls and jewe
 
 ### Craftable Blocks
 * Verantium Bricks
+* Verantium Block
+* Vexal Block
+* Astrill Block
