@@ -13,8 +13,6 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 ### Ingots & Gems
 * Verantium Ingot (Uncommon)
 * Garnet (Uncommon)
-* Soul Gem Fragment (Uncommon)
-* Soul Gem (Rare)
 * Flawless Garnet (Rare)
 * Onyx Gem (Rare)
 * Amethyst (Rare)
