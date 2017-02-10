@@ -42,33 +42,33 @@ Legendary | 95% | 30% | 10%
 
 **Semi-Rare**
 
-Level | Common | Rare | Rare | Semi-Boss
---- | --- | --- | --- | ---
-Normal | 75% | 10% | 2% | 0.5%
-Hardened | 85% | 15% | 5% | 1%
-Superior | 95% | 22.5% | 10% | 4%
-Elite | 100% | 30% | 17.5% | 9%
-Legendary | 100% | 40% | 25% | 15%
+Level | Common | Rare | Legendary
+--- | --- | --- | ---
+Normal | 85% | 10% | 2%
+Hardened | 90% | 15% | 5%
+Superior | 95% | 22.5% | 10%
+Elite | 100% | 30% | 17.5%
+Legendary | 100% | 40% | 25%
 
 **Rare**
 
-Level | Common | Semi-Rare | Rare | Semi-Boss
---- | --- | --- | --- | ---
-Normal | 90% | 20% | 7.5% | 2.5%
-Hardened | 100% | 25% | 12.5% | 5%
-Superior | 100% | 35% | 20% | 10%
-Elite | 100% | 50% | 30% | 17.5%
-Legendary | 100% | 80% | 50% | 27.5%
+Level | Common | Rare | Legendary
+--- | --- | --- | ---
+Normal | 90% | 20% | 5%
+Hardened | 95% | 25% | 12.5%
+Superior | 100% | 35% | 20%
+Elite | 100% | 50% | 30%
+Legendary | 100% | 80% | 50%
 
 **Semi-Boss**
 
-Level | Common | Semi-Rare | Rare | Semi-Boss
---- | --- | --- | --- | ---
-Normal | 100% | 40% | 15% | 5%
-Hardened | 100% | 50% | 25% | 10%
-Superior | 100% | 65% | 40% | 20%
-Elite | 100% | 85% | 60% | 35%
-Legendary | 100% | 100% | 85% | 60%
+Level | Common | Rare | Legendary
+--- | --- | --- | ---
+Normal | 100% | 40% | 15%
+Hardened | 100% | 50% | 25%
+Superior | 100% | 65% | 40%
+Elite | 100% | 85% | 60%
+Legendary | 100% | 100% | 85%
 
 ## Items
 Here you will be able to find every specific item added to each loot table. Sorted by rarity. Tables are split up into 3 categories, items (Lost Eclipse items), weapons (Lost Eclipse and Vanilla weapons), and vanilla (Vanilla Items).
