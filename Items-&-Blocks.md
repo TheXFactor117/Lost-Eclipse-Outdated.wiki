@@ -13,12 +13,10 @@ Here is essentially a complete list of items and blocks in Lost Eclipse, along w
 ### Ingots & Gems
 * Garnet (Common)
 * Verantium Ingot (Uncommon)
-* Flawless Garnet (Rare)
 * Onyx Gem (Rare)
 * Amethyst (Rare)
 * Vexal Gem (Rare)
 * Ethereal Gem (Ultra Rare)
-* Flawless Amethyst (Ultra Rare)
 * Astrill Gem Fragment (Ultra Rare)
 * Astrill Gem (Legendary)
 * Chysolite Gem (Legendary)
