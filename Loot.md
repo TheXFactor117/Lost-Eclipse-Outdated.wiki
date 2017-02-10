@@ -32,13 +32,13 @@ Here are the percentage chances for every loot table possible:
 
 **Common**
 
-Level | Common | Semi-Rare | Rare | Semi-Boss
---- | --- | --- | --- | ---
-Normal | 50% | 5% | 0.5% | 0.05%
-Hardened | 60% | 7% | 0.75% | 0.1%
-Superior | 70% | 10% | 1.25% | 0.5%
-Elite | 80% | 15% | 3% | 0.8%
-Legendary | 90% | 22.5% | 5.5% | 1%
+Level | Common | Semi-Rare | Rare
+--- | --- | --- | ---
+Normal | 50% | 5% | 0.5%
+Hardened | 60% | 7% | 0.75%
+Superior | 70% | 10% | 1.25%
+Elite | 80% | 15% | 3%
+Legendary | 90% | 22.5% | 5.5%
 
 **Semi-Rare**
 
