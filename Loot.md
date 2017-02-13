@@ -4,6 +4,8 @@ Lost Eclipse places a huge emphasis on loot, it might even be one of the core fe
 Here, you'll be able to find the exact workings of our loot system, being able to check what loot can spawn where, even down to the percentages and amount of rolls each table gets.
 
 -----
+### Loot Categories
+Loot is generally divided up into 3 different categories: common loot, rare loot, and legendary loot.
 
 ## Entities
 Monster loot tables are split up into several categories. Monsters are assigned two values: a static rarity and a randomly assigned level. According to these two factors, a loot table is chosen for that monster. For instance, a semi-rare superior monster will be given loot according to the `semirare_superior` loot table.
