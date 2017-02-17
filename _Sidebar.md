@@ -11,3 +11,7 @@
   * [Character Leveling](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Character-Leveling)
 * [Story](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Story)
   * Quests
+* Mod Information
+  * Changelogs
+  * Frequently Asked Questions
+  * Planned Features
