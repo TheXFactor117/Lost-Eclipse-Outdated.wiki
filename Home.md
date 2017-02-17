@@ -22,3 +22,7 @@ A summary of the major features added in by Lost Eclipse can be found [here](htt
   * [Character Leveling](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Character-Leveling)
 * [Story](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Story)
   * Quests
+* Mod Information
+  * Changelogs
+  * Frequently Asked Questions
+  * Planned Features
