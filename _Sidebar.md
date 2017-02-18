@@ -12,6 +12,5 @@
 * [Story](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Story)
   * Quests
 * Mod Information
-  * [Changelogs](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Changelogs)
   * Frequently Asked Questions
   * [Planned Features](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Planned-Features)
