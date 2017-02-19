@@ -4,13 +4,7 @@ Here you will be able to find a rough list of planned features for the mod, alon
 Lost Eclipse's development will be split up into four different stages: Pre-Alpha, Alpha, Beta, and Release. As of now, Lost Eclipse is only in a Pre-Alpha stage, meaning the mod is primarily experimental. Features might be missing, while some features could possibly be removed.
 
 ## Pre-Alpha
-**Pre-Alpha 1**
-* Lay down the foundations of the mod.
-* Stabilize the mod (e.g. preventing crashes).
-* Tweak, tweak, and tweak again.
-
-**Pre-Alpha 2**
-* Monsters?
+...
 
 ## Alpha
 **Alpha 1**
