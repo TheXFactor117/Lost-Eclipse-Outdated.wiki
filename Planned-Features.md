@@ -22,5 +22,5 @@ Lost Eclipse's development will be split up into four different stages: Pre-Alph
 
 ### Pre-Alpha 2
 * Implement difficulty
-? Implement new monsters
-? Character Leveling system
+* Implement new monsters?
+* Character Leveling system?
