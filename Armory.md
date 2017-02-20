@@ -20,6 +20,13 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 
 -----
 
+### Weapon Charts
+Weapon | Type | Damage | Durability
+--- | --- | --- | ---
+**Iron Dagger** | Dagger | 3.5 | 
+
+-----
+
 ### Weapon List
 
 (_italicized_ weapons are uncraftable)  
