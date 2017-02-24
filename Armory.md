@@ -62,33 +62,6 @@ Weapon | Type | Rarity | Damage | Durability
 (_italicized_ weapons are uncraftable)  
 (**bolded** weapons are planned, not yet implemented)
 
-### Generic Melee
-* Iron Dagger
-* Iron Mace
-* Verantium Dagger
-* Verantium Sword
-* Verantium Mace
-* Vexal Dagger
-* Vexal Sword
-* Vexal Mace
-* Astrill Dagger
-* Astrill Sword
-* Astrill Mace
-
-### Special Melee
-* _Crystallized Sword_
-* Gyro Mace
-* _Shadow Blade_ - inflicts weakness
-* _Malice Blade_
-* **_Blade of Woe_** (Rare) - restores a bit of health back per hit (percentage chance)
-* _Dark Malice Blade_ - inflicts the wither effect
-* **Soul Infused Sword** - increases amount of souls captured
-* _Divine Rapier_
-* _Void Hammer_ - increased knockback
-* _Excalibur Rapier_ - inflicts fire
-* _**Ardon's Dagger**_ (Ancient)
-* _**Blade of the Founders**_ (Ancient)
-
 ### Generic Ranged
 * Iron Staff (Uncommon) - shoots magic
 * Verantium Staff (Rare) - shoots magic
