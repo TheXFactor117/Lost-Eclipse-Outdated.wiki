@@ -7,7 +7,7 @@
     * [Dungeons](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Dungeons)
   * [Monsters](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Monsters)
     * Bosses
-* Mod Mechanics
+* [Mod Mechanics](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Mod-Mechanics)
   * [Character Leveling](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Character-Leveling)
 * [Story](https://github.com/TheXFactor117/Lost-Eclipse/wiki/Story)
   * Quests
