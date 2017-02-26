@@ -27,9 +27,9 @@ Generic Melee Weapons
 
 Weapon | Type | Rarity | Damage | Durability
 --- | --- | --- | --- | ---
-Iron Dagger | Dagger | Common | 3 |
+Iron Dagger | Dagger | Common | 4 |
 Iron Mace | Mace | Common | 9 |
-Verantium Dagger | Dagger | Uncommon | 3 |
+Verantium Dagger | Dagger | Uncommon | 4 |
 Verantium Sword | Sword | Uncommon | 6 |
 Verantium Mace | Mace | Uncommon | 9 |
 Vexal Dagger | Dagger | Rare | 3.25 |
