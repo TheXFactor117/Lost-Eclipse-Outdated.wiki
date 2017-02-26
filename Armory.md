@@ -20,22 +20,24 @@ There are more than just armor sets too, though, refer to the Special Armor sect
 
 -----
 
+(**bolded** weapons are planned, not yet implemented)
+
 ### Weapon Charts
 Generic Melee Weapons
 
 Weapon | Type | Rarity | Damage | Durability
 --- | --- | --- | --- | ---
-**Iron Dagger** | Dagger | Common | 3 |
-**Iron Mace** | Mace | Common | 9 |
-**Verantium Dagger** | Dagger | Uncommon | 3 |
-**Verantium Sword** | Sword | Uncommon | 6 |
-**Verantium Mace** | Mace | Uncommon | 9 |
-**Vexal Dagger** | Dagger | Rare | 3.25 |
-**Vexal Sword** | Sword | Rare | 6.5 |
-**Vexal Mace** | Mace | Rare | 9.75 |
-**Astrill Dagger** | Dagger | Legendary | 4 |
-**Astrill Sword** | Sword | Legendary | 8 |
-**Astrill Mace** | Mace | Legendary | 12 |
+Iron Dagger | Dagger | Common | 3 |
+Iron Mace | Mace | Common | 9 |
+Verantium Dagger | Dagger | Uncommon | 3 |
+Verantium Sword | Sword | Uncommon | 6 |
+Verantium Mace | Mace | Uncommon | 9 |
+Vexal Dagger | Dagger | Rare | 3.25 |
+Vexal Sword | Sword | Rare | 6.5 |
+Vexal Mace | Mace | Rare | 9.75 |
+Astrill Dagger | Dagger | Legendary | 4 |
+Astrill Sword | Sword | Legendary | 8 |
+Astrill Mace | Mace | Legendary | 12 |
 
 Special Melee Weapons
 
@@ -43,17 +45,17 @@ Weapon | Type | Rarity | Damage | Durability
 --- | --- | --- | --- | ---
 **Light Crystal Sword** | Sword | Uncommon | 7 |
 **Dark Crystal Sword** | Sword | Uncommon | 7 |
-**Gyro Mace** | Mace | Uncommon | 10 |
-**Shadow Blade** | Sword | Rare | 8 |
-**Malice Blade** | Sword | Rare | 8 |
-**Blade of Woe** | Dagger | Rare | 9.5 |
-**Dark Malice Blade** | Sword | Ultra Rare | 11 |
-**Soul Infused Sword** | Sword | Ultra Rare | 9 |
-**Divine Rapier** | Sword | Ultra Rare | 10 |
-**Void Hammer** | Mace | Legendary | 16 |
-**Excalibur Rapier** | Sword | Legendary | 12 |
-**Ardon's Dagger** | Sword | Archaic | 14 |
-**Blade of the Founders** | Sword | Archaic | 19 |
+Gyro Mace | Mace | Uncommon | 10 |
+Shadow Blade | Sword | Rare | 8 |
+Malice Blade | Sword | Rare | 8 |
+Blade of Woe | Dagger | Rare | 9.5 |
+Dark Malice Blade | Sword | Ultra Rare | 11 |
+Soul Infused Sword | Sword | Ultra Rare | 9 |
+Divine Rapier | Sword | Ultra Rare | 10 |
+Void Hammer | Mace | Legendary | 16 |
+Excalibur Rapier | Sword | Legendary | 12 |
+Ardon's Dagger | Sword | Archaic | 14 |
+Blade of the Founders | Sword | Archaic | 19 |
 
 -----
 
